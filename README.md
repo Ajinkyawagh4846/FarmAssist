@@ -175,9 +175,9 @@ This project is developed for the Smart India Hackathon and is intended for educ
 ## 🆘 Support
 
 For technical support or questions:
-- Email: support@krishisahayi.gov.in
-- Helpline: 1800-XXX-XXXX
-- WhatsApp: +91-XXXXX-XXXXX
+- Email: ajinkyawagh2005@gmail.com
+- Helpline: 1800-8856875336
+- WhatsApp: +91-8856875336
 
 ## 🎯 Future Enhancements
 
