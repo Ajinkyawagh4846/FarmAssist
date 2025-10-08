@@ -176,8 +176,8 @@ This project is developed for the Smart India Hackathon and is intended for educ
 
 For technical support or questions:
 - Email: ajinkyawagh2005@gmail.com
-- Helpline: 1800-8856875336
-- WhatsApp: +91-8856875336
+- Linkedin: https://www.linkedin.com/in/ajinkya-wagh-a201212b8/
+- Mobile: +91-8856875336
 
 ## 🎯 Future Enhancements
 
