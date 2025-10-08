@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  
+  .malayalam {
+    font-family: 'Noto Sans Malayalam', sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gov-green hover:bg-green-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-white hover:bg-gray-50 text-gov-green border border-gov-green font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .card {
+    @apply bg-white rounded-lg shadow-md border border-gray-200 p-6;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gov-green focus:border-transparent outline-none transition-all duration-200;
+  }
+  
+  .flag-strip {
+    @apply h-1 bg-gradient-to-r from-gov-saffron via-white to-gov-green;
+  }
+}
